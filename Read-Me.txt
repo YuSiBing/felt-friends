@@ -1,0 +1,18 @@
+FELT FRIENDS   /   12 icons for Mac
+By SibingBuilds, developer of FolderBloom. Artwork created with AI assistance.
+
+Open Preview.png to pick a friend. Each number matches both the PNG and ICNS folders.
+No app, account, or purchase is required.
+
+Change a folder icon
+1. Open the matching PNG in Preview. Press Command-A, then Command-C.
+2. In Finder, select the folder you want to customize. Press Command-I.
+3. Click the tiny icon next to the folder name at the top left of Get Info.
+4. Press Command-V. Repeat with another image whenever you like.
+
+To restore the original, select that tiny icon again and press Delete.
+If you see a generic PNG icon, copy the image inside Preview, not the file in Finder.
+Try a regular folder you own if macOS prevents changes to a protected item.
+
+The ICNS files include small and Retina sizes for tools that accept Mac icons.
+Optional: Control-click Wallpaper.png in Finder and choose Set Desktop Picture.
